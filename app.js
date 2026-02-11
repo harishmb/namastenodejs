@@ -1,4 +1,4 @@
 
-const {msg,calculateSum} = require("./sum.js");
-console.log(msg);
+const {calculateSum,calculateMultiply} = require("./caluculate");
 console.log(calculateSum(10, 10));
+console.log(calculateMultiply(20, 10));
