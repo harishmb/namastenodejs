@@ -1,0 +1,21 @@
+Module is group of js code which is private itself.
+if you want to access the module use require to import the js code
+
+there are 2 modules ::
+common js module (CJS Module)
+export js module ((mjs)/(esm)/ES6 Module)
+
+in json
+{
+    type:commonjs / module
+}
+
+
+common js module (CJS Module)::
+module.export
+require
+
+
+export js module (mjs Module)::
+import
+export 
